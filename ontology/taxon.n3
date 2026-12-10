@@ -1,0 +1,21 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/setonix-brachyurus> a eco:MammalSpecimen ;
+    dct:title "Quokka" ;
+    dwc:scientificName "Setonix brachyurus" ;
+    dwc:vernacularName "Quokka" ;
+    dwc:order "Diprotodontia" ;
+    dwc:family "Macropodidae" ;
+    eco:bodyPlan "macropod" ;
+    eco:bodyLengthM "0.4"^^xsd:decimal ;
+    eco:spanM "0.4"^^xsd:decimal ;
+    eco:adultMassKg "3.5"^^xsd:decimal ;
+    eco:groundContact "basal_y_0" ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/setonix-brachyurus#socket_paw_or_fluke> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/setonix-brachyurus#socket_gaze> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/setonix-brachyurus#socket_forage> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/setonix-brachyurus#socket_blowhole_or_muzzle> .
