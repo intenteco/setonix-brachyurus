@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/setonix-brachyurus"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/setonix-brachyurus"
 "@type": "HypermediaAssetManifest"
 name: "setonix-brachyurus"
 slug: "setonix-brachyurus"
@@ -36,3 +36,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:18f855787d6351f457137a2bd0a3217c06320f298b6744126c6ca6385e969357"
   pre_upgrade_sha256: "18f855787d6351f457137a2bd0a3217c06320f298b6744126c6ca6385e969357"
+
+spatial_boundaries:
+  aabb_min_m: [-0.0587, -0.0, -0.2673]
+  aabb_max_m: [0.0587, 0.4, 0.0994]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"

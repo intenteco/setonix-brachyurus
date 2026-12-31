@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 293504,
-    "path": "\\\\?\\C:\\github\\eco-intent\\setonix-brachyurus\\dist\\setonix-brachyurus.10d",
+    "path": "\\/?/<workspace>/eco-intent/setonix-brachyurus/dist/setonix-brachyurus.10d",
     "sha256": "49f298e2594d22ae0f32d5a2d39e3538e348ae7a1fe22fa84a51732c9c9f6438"
   },
   "textures": {
