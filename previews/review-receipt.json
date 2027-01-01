@@ -3,25 +3,25 @@
     "active_harmonic_order": 12,
     "bounds_max": [
       0.058720000088214874,
-      0.4000000059604645,
-      0.09940200299024582
+      0.4000210165977478,
+      0.09935633093118668
     ],
     "bounds_min": [
       -0.058720000088214874,
-      -1.4999999621068127e-05,
-      -0.2672539949417114
+      -0.000014999999621068127,
+      -0.26725292205810547
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 0.7834281325340271,
+    "camera_distance": 0.7834059000015259,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      0.19999250769615173,
-      -0.0839259922504425
+      0.2000030130147934,
+      -0.0839482992887497
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
-    "holo_segment_count": 22,
+    "holo_segment_count": 29,
     "lighting": {
       "ambient_intensity": 0.44999998807907104,
       "clear_color": [
@@ -44,80 +44,80 @@
     },
     "materials": "canonical-MAT1",
     "normals": "authored",
-    "requested_camera_distance": 0.7834281325340271,
+    "requested_camera_distance": 0.7834059000015259,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
-    "triangle_count": 20744,
-    "vertex_count": 10422,
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
+    "triangle_count": 15980,
+    "vertex_count": 8040,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 293504,
-    "path": "\\/?/<workspace>/eco-intent/setonix-brachyurus/dist/setonix-brachyurus.10d",
-    "sha256": "49f298e2594d22ae0f32d5a2d39e3538e348ae7a1fe22fa84a51732c9c9f6438"
+    "bytes": 2272832,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\setonix-brachyurus\\subd\\export\\setonix-brachyurus-pbr.10d",
+    "sha256": "238c01280403b40af07858ee9f80e80b0a1f4eb4086905f78fa42b04b5671976"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 300930,
-      "camera_distance_applied": 0.7834281325340271,
-      "camera_distance_requested": 0.7834281325340271,
+      "bytes": 4793528,
+      "camera_distance_applied": 0.7834059000015259,
+      "camera_distance_requested": 0.7834059000015259,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        0.19999250769615173,
-        -0.0839259922504425
+        0.2000030130147934,
+        -0.0839482992887497
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "ed8e3e4fd6a9067c4a71aa46bb3b10a8bc6d27cc97c0199a216b9372d41995b0",
+      "sha256": "2195f05e3c916e96f76ee5d32819a156cfe2d1ef9bf24fa2dbb22a26aa626a7f",
       "width": 2048
     },
     {
-      "bytes": 281458,
-      "camera_distance_applied": 0.7834281325340271,
-      "camera_distance_requested": 0.7834281325340271,
+      "bytes": 4762652,
+      "camera_distance_applied": 0.7834059000015259,
+      "camera_distance_requested": 0.7834059000015259,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        0.19999250769615173,
-        -0.0839259922504425
+        0.2000030130147934,
+        -0.0839482992887497
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "20a77a64f17eed8eca8b95c05b641ea94d58639b26a5f3222b9a9771717a8b18",
+      "sha256": "cc15e8b65f0edf82da7f7e265c35b730aa90f8ea2a474ea03686ca7cff24c4ee",
       "width": 2048
     },
     {
-      "bytes": 232156,
-      "camera_distance_applied": 0.7834281325340271,
-      "camera_distance_requested": 0.7834281325340271,
+      "bytes": 4771464,
+      "camera_distance_applied": 0.7834059000015259,
+      "camera_distance_requested": 0.7834059000015259,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        0.19999250769615173,
-        -0.0839259922504425
+        0.2000030130147934,
+        -0.0839482992887497
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "c908f3a919cb4de265ab449a4c9f2c014d3b884d4f5269d23687d18e23ff779f",
+      "sha256": "f149352bfd97efe9b92c6199c65b5bd6e35796296a80284950cbaf3b02c8b209",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-23",
-  "slug": "setonix-brachyurus",
-  "inspected_by_generator": false
+  ]
 }
